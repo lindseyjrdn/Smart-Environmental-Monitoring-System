@@ -130,7 +130,7 @@ The build was validated in stages: sensor, LCD, LED, serial logging, and analysi
 
 ## Report
 
-Technical report: add the final revised DOCX to `docs/technical_report.docx` before publishing..
+Technical report: 'smart_environmental_monitoring_system_report.pdf'
 
 ## Author
 
