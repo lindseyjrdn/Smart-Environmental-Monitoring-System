@@ -130,7 +130,7 @@ The build was validated in stages: sensor, LCD, LED, serial logging, and analysi
 
 ## Report
 
-Technical report: [Smart_Environmental_Monitoring_System_Report.pdf](https://github.com/user-attachments/files/37039278/Smart_Environmental_Monitoring_System_Report.pdf)
+Technical report: [Smart_Environmental_Monitoring_System_Report](path/to/Smart_Environmental_Monitoring_System_Report.pdf)
 
 
 ## Author
