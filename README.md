@@ -83,8 +83,7 @@ smart-environmental-monitor/
 │   ├── humidity_graph.png
 │   ├── temperature_vs_time_additional.png
 │   └── humidity_additional.png
-└── docs/
-    └── technical_report.docx
+└── smart_environmental_monitoring_report.pdf
 ```
 
 ## Reproduce the project
