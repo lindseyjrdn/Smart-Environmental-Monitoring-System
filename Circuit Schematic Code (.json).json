@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "author": "Lindsey G. Jordan - reconstructed project schematic",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 180,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": -160,
+      "left": 350,
+      "attrs": {
+        "pins": "full"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 170,
+      "left": 450,
+      "attrs": {
+        "temperature": "24",
+        "humidity": "50"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": -140,
+      "left": 100,
+      "attrs": {
+        "value": "250"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": 350,
+      "left": 520,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled",
+      "top": 390,
+      "left": 410,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rback",
+      "top": -40,
+      "left": 700,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:5V",
+      "dht:VCC",
+      "red",
+      []
+    ],
+    [
+      "uno:5V",
+      "lcd:VDD",
+      "red",
+      []
+    ],
+    [
+      "uno:5V",
+      "pot:VCC",
+      "red",
+      []
+    ],
+    [
+      "uno:5V",
+      "rback:1",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "dht:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "lcd:VSS",
+      "black",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "lcd:RW",
+      "black",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "lcd:K",
+      "black",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "pot:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "led:C",
+      "black",
+      []
+    ],
+    [
+      "uno:7",
+      "dht:SDA",
+      "green",
+      []
+    ],
+    [
+      "uno:12",
+      "lcd:RS",
+      "blue",
+      []
+    ],
+    [
+      "uno:11",
+      "lcd:E",
+      "blue",
+      []
+    ],
+    [
+      "uno:5",
+      "lcd:D4",
+      "blue",
+      []
+    ],
+    [
+      "uno:4",
+      "lcd:D5",
+      "blue",
+      []
+    ],
+    [
+      "uno:3",
+      "lcd:D6",
+      "blue",
+      []
+    ],
+    [
+      "uno:2",
+      "lcd:D7",
+      "blue",
+      []
+    ],
+    [
+      "pot:SIG",
+      "lcd:V0",
+      "blue",
+      []
+    ],
+    [
+      "uno:8",
+      "rled:1",
+      "blue",
+      []
+    ],
+    [
+      "rled:2",
+      "led:A",
+      "blue",
+      []
+    ],
+    [
+      "rback:2",
+      "lcd:A",
+      "blue",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
