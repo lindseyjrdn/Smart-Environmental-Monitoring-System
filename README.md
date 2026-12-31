@@ -32,11 +32,11 @@ Three additional CSV trials are included:
 
 ### Plots
 
-![Combined temperature and humidity plot](environmental_graph.png)
+![Combined temperature and humidity plot](figures/environmental_graph.png)
 
-![Humidity versus time](humidity_graph.png)
+![Humidity versus time](figures/humidity_graph.png)
 
-Additional submitted plots: [temperature](temperature_vs_time_additional.png) · [humidity](humidity_additional.png). These ~70-second plots do **not** match the duration/endpoints of `temperaturehand_test.csv` and should not be represented as graphs of that CSV.
+Additional submitted plots: [temperature](figures/temperature_vs_time_additional.png) · [humidity](figures/humidity_additional.png). These ~70-second plots do **not** match the duration/endpoints of `temperaturehand_test.csv` and should not be represented as graphs of that CSV.
 
 ## Hardware
 
